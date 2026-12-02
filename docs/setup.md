@@ -33,7 +33,3 @@ Say “Use engineering-workflow,” or add this to your agent instructions:
 > For rough project ideas, substantial features, or session migrations, use the `engineering-workflow` skill, announce each meaningful transition, and continue through verification. Keep routine fixes short.
 
 Use `AGENTS.md` for Codex or OpenCode and `CLAUDE.md` for Claude Code. If Claude imports `AGENTS.md`, add the line there once. See [Other Clients](https://github.com/vercel-labs/skills/blob/main/docs/agents.md) for supported adapters. Clients without a skill loader can read a local copy of the lead skill.
-
-### Moving from Idea to Slice
-
-Compare existing skills before updating. For a manual install, back up your instructions and replace the old workflow pointer with the line above. Keep your checkpoints and existing context plugin.

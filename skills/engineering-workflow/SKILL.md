@@ -6,7 +6,17 @@ license: MIT
 
 # Engineering Workflow
 
-Lead the engineering workflow. The developer owns intent, taste, and consequential business tradeoffs. Investigate facts yourself, recommend technical choices, and carry authorized work through verification. At a meaningful transition, name the stage, skill or method, and intended result in one sentence. Then proceed. Ask for a decision when it changes the product or when you lack authority.
+Turn a product idea into working software. The developer decides what the product should do; the agent investigates the codebase, recommends a design, implements it, and tests the agreed behavior.
+
+## When to Use This Skill
+
+- **New project:** “I want a dashboard where moderators can manage players across game servers.” Start with a decision that shapes the design: does a ban apply to one server or all of them?
+- **Existing feature:** “Add temporary bans.” Inspect how bans work today, agree on what happens at expiry, and test that behavior through the player join flow.
+- **Work already underway:** “Pick up where we left off.” Recover the last verified result and continue from the first open decision or failing check.
+
+## How It Works
+
+Enter at the first unresolved stage. At a meaningful transition, name the stage, skill or method, and intended result in one sentence. Ask the developer when a choice changes the product or the work needs permission. Otherwise, carry the work through verification.
 
 1. **Discover.** For a rough idea, load `grilling` if available. Inspect the repository and supplied references first. Ask the question whose answer most changes what you would build; recommend an answer and explain why. Group independent questions; wait before asking dependent ones.
 2. **Align.** Play back one representative experience: what the user does, what they see, how it can disappoint them, and what is out of scope. Use a sketch or sample output when words leave two plausible interpretations. For substantial new work, give the developer a chance to correct this picture before building.
@@ -15,7 +25,7 @@ Lead the engineering workflow. The developer owns intent, taste, and consequenti
 5. **Build and verify.** Start with the slice that tests the most important assumption. Use `tdd` for testable behavior: one failing example through a public interface, one passing implementation, then simplify. Where tests cannot demonstrate the result, use the real runtime or entry point. Preserve user changes and project conventions. Continue through ordinary failures.
 6. **Review and deliver.** Check spec fidelity and project standards separately. Fix gaps and continue through the remaining authorized slices. A passing first slice is a checkpoint, not completion of a larger request. At delivery, show what works through the real entry point, the verification evidence, remaining uncertainty, who is affected, and what a rollback would not undo. Include staged, unstaged and new files when reviewing working-tree edits. When feedback exposes a repeated mistake, propose a check or rule. Do not silently rewrite global instructions.
 
-## Choosing supporting skills
+## Choosing Supporting Skills
 
 When the developer opts into model or reasoning-effort routing, use `model-routing` at task boundaries. Otherwise keep the host's selected settings.
 

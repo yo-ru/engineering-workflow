@@ -5,7 +5,9 @@
 1. Explain the workflow with one example from the developer’s project. Offer a [chat-only trial](../skills/engineering-workflow/SKILL.md), project install, global install, or skip. A trial reads the lead skill without writing files.
 2. For an install, identify the client and check for existing skills with the same names. Recommend a scope and skill selection, show what would change, and wait for confirmation.
 3. Run the installer for the approved client, scope, and skills. For a project install, run it from the developer’s project directory. Ask separately before changing default instructions or [compaction settings](context.md).
-4. Verify with `npx skills list` (add `-g` for global installs). Check the client’s skill picker when available, then show how to start: “Use engineering-workflow. I want to build…”
+4. Verify with `npx skills list` (add `-g` for global installs). Check the client’s skill picker when available.
+5. Offer [Workflow Preferences](../skills/workflow-preferences/SKILL.md): “Want to save how you like projects run, or keep the defaults?” If accepted, follow the helper and preview the edit before writing. Skip this for a chat-only trial. CLI-only installs can ask for `workflow-preferences` later.
+6. Start with “Use engineering-workflow. I want to build…” For a new GitHub repo with CI, ask for [`github-project-setup`](../skills/github-project-setup/SKILL.md).
 
 ## CLI Commands
 

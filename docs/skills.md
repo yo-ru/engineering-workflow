@@ -4,6 +4,8 @@ Install `engineering-workflow` and the skills you need. **Automatic:** the agent
 
 | Stage | Skill | Mode | When to use it |
 |---|---|---|---|
+| Install | [workflow-preferences](../skills/workflow-preferences) | Explicit | Choose, preview, update, or remove saved workflow preferences. |
+| Project Setup | [github-project-setup](../skills/github-project-setup) | Explicit | Bootstrap GitHub and verify CI on a real PR. |
 | Throughout | [model-routing](../skills/model-routing) | Automatic on request | Match reasoning effort to the task. Keep the preferred model unless worker routing is authorized. |
 | Discovery | [grilling](../skills/grilling) | Automatic | Turn a rough idea into decisions; investigate facts before asking the owner. |
 | Discovery | [grill-with-docs](../skills/grill-with-docs) | Explicit | Combine `grilling` and `domain-modeling` when terms and decisions should be recorded during the interview. |

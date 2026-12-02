@@ -30,6 +30,8 @@ Read docs/setup.md. Show me how it would work on my project, then ask whether to
 
 Prefer the terminal? See [CLI Commands](docs/setup.md#cli-commands).
 
+During agent-led installation, you can save preferences such as “use GitHub Issues and Actions; leave merges to me.” The agent previews the instruction-file edit first.
+
 ## How Work Moves
 
 ```mermaid
@@ -69,6 +71,8 @@ You open your agent in an empty project folder. There’s no code or stack yet.
 |---|---|---|
 | Throughout | [`engineering-workflow`](skills/engineering-workflow) | Guides the conversation, chooses the next step, and follows the agreed scope through delivery. |
 | Throughout (Optional) | [`model-routing`](skills/model-routing) | Recommends reasoning effort for the task and, when permitted, a model for a worker. |
+| Install | [`workflow-preferences`](skills/workflow-preferences) | Helps you choose and save project or personal defaults. |
+| Project Setup | [`github-project-setup`](skills/github-project-setup) | Connects the repo, tracker, and CI through the first verified PR. |
 | Discover | [`grilling`](skills/grilling) | Asks questions that change the design, such as whether a ban applies to one server or the whole game. |
 | Discover | [`to-questionnaire`](skills/to-questionnaire) | Turns unanswered questions into a short questionnaire when someone outside the conversation has the answers. |
 | Align | [`grill-with-docs`](skills/grill-with-docs) | Pairs the interview with `domain-modeling` so agreed terms and decisions are recorded as you go. |
